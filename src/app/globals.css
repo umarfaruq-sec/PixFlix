@@ -1,0 +1,16 @@
+@import "tailwindcss";
+:root{--ac:#2563eb;--ac2:#22d3ee;--on-ac:#fff;--grad:linear-gradient(120deg,var(--ac),var(--ac2));--bg:#0b0b12;--sf:#151521;--sf2:#232334;--tx:#f1f1f8;--mu:#9a9ab0;--bd:#ffffff14}
+[data-theme="light"]{--bg:#f5f5fa;--sf:#fff;--sf2:#e9e9f2;--tx:#14141f;--mu:#5d5d72;--bd:#00000018}
+html,body{background:var(--bg);color:var(--tx)}
+body{font-family:system-ui,Arial,sans-serif}
+.card{background:var(--sf);border:1px solid var(--bd);border-radius:14px}
+.btn{background:var(--grad);color:var(--on-ac);border-radius:999px;padding:.5rem 1.1rem;font-weight:700;font-size:.9rem;display:inline-block;cursor:pointer}
+.btn-g{background:var(--sf2);color:var(--tx)}
+.chip{background:var(--sf2);color:var(--tx);border-radius:999px;padding:.3rem .9rem;font-size:.85rem;display:inline-block;cursor:pointer}
+.chip.on{background:var(--grad);color:var(--on-ac)}
+.field{width:100%;background:var(--sf2);color:var(--tx);border-radius:10px;padding:.7rem .9rem;margin:.25rem 0 1rem;border:1px solid var(--bd)}
+.gtext{background-image:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent}
+@keyframes pop{0%{transform:scale(0);opacity:0}70%{transform:scale(1.25)}100%{transform:scale(1);opacity:1}}
+@keyframes load{from{width:0}to{width:100%}}
+@keyframes rise{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:none}}
+html[data-motion="reduce"] *{animation:none!important;transition:none!important}
